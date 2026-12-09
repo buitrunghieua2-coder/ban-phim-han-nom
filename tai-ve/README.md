@@ -1,5 +1,7 @@
 # 📥 Tải về
 
+**Android:** cách khuyên dùng là cài từ **[Google Play](https://play.google.com/store/apps/details?id=vn.hannom.keyboard)**, ứng dụng sẽ tự cập nhật. Tệp APK bên dưới dành cho máy không có Google Play.
+
 | Tệp | Dành cho | Tải trực tiếp |
 |---|---|---|
 | `BanPhimHanNom-1.4.1.apk` | Điện thoại **Android** 5.0 trở lên | [Tải APK](https://github.com/buitrunghieua2-coder/ban-phim-han-nom/raw/main/tai-ve/BanPhimHanNom-1.4.1.apk) |

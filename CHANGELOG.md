@@ -2,6 +2,8 @@
 
 ## Bàn phím Hán Nôm cho Android
 
+**08/12/2026:** bản 1.4.1 chính thức có trên [Google Play](https://play.google.com/store/apps/details?id=vn.hannom.keyboard).
+
 ### 1.4.1 — 12/11/2026
 - Biểu tượng ứng dụng đổi sang chữ 𡨸 (chữ), khớp với biểu tượng trên Google Play.
 - Android 15–16: bàn phím chừa chỗ cho thanh điều hướng (vạch cử chỉ hoặc ba nút), hàng phím cuối không còn bị che.
